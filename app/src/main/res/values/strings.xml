@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ListFruitRecyclerView</string>
+    <string name="fruitName">Nom de Fruit</string>
+</resources>
